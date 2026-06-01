@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+
+    <style>
+          *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        nav{
+            height: 85px;
+            background-color: black;
+            color:white;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        nav > .aside{
+            display: flex;
+            gap:20px;
+        }
+        main{
+            flex-wrap: wrap;
+            gap: 20px;
+            display: flex;
+            justify-content: space-between;
+            background-color: violet;
+        
+        }
+        .card{
+            height: 300px;
+            width: 300px;
+            background-color: rgb(182, 204, 227);
+            border-radius: 20px;
+            padding: 20px;
+
+        }
+        .card>img{
+            height: 100px;
+            display: block;
+            margin: auto;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav>
+            <h1>productApp</h1>
+
+            <div class="aside">
+                <h2 id="h2"></h2>
+                <button class="logout">logout</button>
+            </div>
+    </nav>
+    <main>
+
+    </main>
+
+
+    <script src="./home.js"></script>
+</body>
+</html>
